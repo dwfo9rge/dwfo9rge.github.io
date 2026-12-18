@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51樱花动漫_高清动漫在线观看_新番连载与动漫资讯</title>
+<meta name="description" content="51樱花动漫品牌官网，提供新番连载、经典动漫高清回看、番剧评分榜单、追番日历与动漫资讯解析，界面清爽、分类清晰，适合日常追番。">
+<meta name="keywords" content="51樱花动漫,高清动漫在线观看,新番连载,动漫资讯,追番日历">
+<meta name="theme-color" content="#7a4fd1">
+<link rel="canonical" href="https://www.51-yinghua-dm.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51樱花动漫",
+  "alternateName":"51樱花动漫官网",
+  "url":"https://www.51-yinghua-dm.example/",
+  "description":"51樱花动漫品牌官网，聚合新番连载、经典回看、番剧榜单与动漫资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"51樱花动漫"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51-yinghua-dm.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#7a4fd1;
+  --brand-deep:#4a2b8f;
+  --brand-soft:#efe9fb;
+  --accent:#e2618f;
+  --accent-soft:#fdeaf1;
+  --ink:#1e1a2b;
+  --ink-2:#4a4560;
+  --ink-3:#7b7691;
+  --line:#e3dfee;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,40,120,.10);
+  --shadow-sm:0 4px 14px rgba(60,40,120,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部信息条 */
+.topbar{background:linear-gradient(90deg,var(--brand-deep),var(--brand) 55%,var(--accent));color:#fff;font-size:.82rem}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.5rem 0;flex-wrap:wrap}
+.topbar b{font-weight:600}
+.topbar span{opacity:.92}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand-deep);letter-spacing:.5px;flex-shrink:0}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(122,79,209,.35);
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main-nav a.active{color:var(--brand-deep);background:var(--brand-soft);font-weight:600}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(122,79,209,.16),transparent 60%),
+    radial-gradient(760px 420px at 88% 12%,rgba(226,97,143,.14),transparent 62%),
+    linear-gradient(180deg,#fff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3rem}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.7rem);letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero .lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;box-shadow:0 10px 24px rgba(122,79,209,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(122,79,209,.4)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--brand-deep)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:1px solid rgba(122,79,209,.14);aspect-ratio:4/3;object-fit:cover;width:100%}
+.petal{
+  position:absolute;width:14px;height:14px;border-radius:50% 0 50% 50%;background:var(--accent);
+  opacity:.5;transform:rotate(25deg);animation:float 6s ease-in-out infinite;
+}
+.petal.p1{top:-8px;left:12%}
+.petal.p2{bottom:12%;right:-6px;width:10px;height:10px;background:var(--brand);animation-delay:1.2s}
+.petal.p3{top:34%;left:-10px;width:8px;height:8px;background:var(--accent);animation-delay:2.2s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(25deg)}50%{transform:translateY(-12px) rotate(60deg)}}
+@media (prefers-reduced-motion:reduce){.petal{animation:none}}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{margin-bottom:1.8rem;max-width:46em}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--brand);
+  background:var(--brand-soft);padding:.25rem .75rem;border-radius:999px;font-weight:700;margin-bottom:.7rem}
+.eyebrow.pink{color:#b3316a;background:var(--accent-soft)}
+h2.sec-title{font-size:clamp(1.35rem,2.6vw,1.8rem)}
+.sec-desc{color:var(--ink-2);font-size:.98rem}
+
+/* 筛选工具条 */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.5rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(122,79,209,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);font-size:.9rem;filter:grayscale(.3)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-tip{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(122,79,209,.35)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;padding:.18rem .6rem;border-radius:8px;font-size:.74rem;font-weight:700;
+  background:rgba(30,26,43,.72);color:#fff;backdrop-filter:blur(4px);
+}
+.badge.hot{background:linear-gradient(135deg,var(--accent),#f08a5d)}
+.badge.new{background:linear-gradient(135deg,var(--brand),#9470e6)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin-bottom:.35rem}
+.card-meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.55rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;padding:.32rem .72rem;border-radius:999px;
+  border:1px solid var(--line);color:var(--ink-2);background:#fff;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b3316a}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b3316a;font-weight:700}
+.fav-btn{margin-left:auto;font-size:.84rem;padding:.32rem .72rem;border-radius:999px;border:1px solid var(--line);color:var(--ink-3);transition:all .2s}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.fav-btn.faved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 追番日历 */
+.calendar{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem}
+.day h3{font-size:.95rem;color:var(--brand-deep);display:flex;justify-content:space-between;align-items:center}
+.day h3 small{font-weight:600;font-size:.72rem;color:var(--ink-3);background:var(--brand-soft);padding:.1rem .5rem;border-radius:999px}
+.day ul{list-style:none;padding:0;margin:.6rem 0 0;font-size:.86rem;color:var(--ink-2);display:grid;gap:.4rem}
+.day li{display:flex;justify-content:space-between;gap:.5rem;border-bottom:1px dashed var(--line);padding-bottom:.35rem}
+.day li:last-child{border-bottom:none;padding-bottom:0}
+.day li span{color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* 榜单 */
+.rank-list{display:grid;gap:.8rem}
+.rank{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1.1rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.rank:hover{border-color:rgba(226,97,143,.4);box-shadow:var(--shadow-sm);transform:translateX(4px)}
+.rank .no{
+  width:34px;height:34px;flex-shrink:0;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.rank:nth-child(1) .no{background:linear-gradient(135deg,var(--accent),#f7a072);color:#fff}
+.rank:nth-child(2) .no{background:linear-gradient(135deg,var(--brand),#9470e6);color:#fff}
+.rank:nth-child(3) .no{background:linear-gradient(135deg,#35b3c4,#69d3df);color:#fff}
+.rank-info{flex:1;min-width:0}
+.rank-info b{display:block;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-info small{color:var(--ink-3);font-size:.82rem}
+.score{font-weight:800;color:var(--brand);font-size:1.05rem;font-variant-numeric:tabular-nums}
+
+/* 资讯 */
+.news{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:box-shadow .2s,border-color .2s}
+.news-item:hover{box-shadow:var(--shadow-sm);border-color:rgba(122,79,209,.3)}
+.news-item time{font-size:.78rem;color:var(--ink-3);letter-spacing:.4px}
+.news-item h3{font-size:1.03rem;margin:.4rem 0 .5rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem}
+.tag{display:inline-block;font-size:.75rem;padding:.12rem .6rem;border-radius:6px;background:var(--brand-soft);color:var(--brand-deep);margin-right:.35rem}
+
+/* 常见问题 */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem}
+.faq details[open]{border-color:rgba(122,79,209,.4);box-shadow:var(--shadow-sm)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 2.6rem .85rem 1.05rem;font-weight:600;font-size:.96rem;position:relative;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1rem;top:50%;transform:translateY(-50%);
+  width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:700;font-size:1rem;transition:transform .2s,background .2s;
+}
+.faq details[open] summary::after{content:"–";background:var(--brand);color:#fff}
+.faq .faq-a{padding:0 1.05rem 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* 评论区 */
+.comment-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.comment-form input,.comment-form textarea{
+  padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;color:var(--ink);
+  outline:none;transition:border-color .2s,box-shadow .2s;background:#fdfcff;
+}
+.comment-form input:focus,.comment-form textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(122,79,209,.14)}
+.comment-form input{flex:1 1 170px}
+.comment-form textarea{flex:1 1 100%;min-height:84px;resize:vertical}
+.comment-list{display:grid;gap:.9rem}
+.comment{border-top:1px dashed var(--line);padding-top:.9rem}
+.comment:first-child{border-top:none;padding-top:0}
+.comment .who{font-weight:700;font-size:.9rem;color:var(--brand-deep)}
+.comment .who small{font-weight:500;color:var(--ink-3);margin-left:.5rem}
+.comment p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 .4rem}
+.comment-actions{display:flex;gap:.6rem}
+.mini{font-size:.8rem;color:var(--ink-3);border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;transition:all .2s}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* 订阅横幅 */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 62%,var(--accent));
+  border-radius:24px;color:#fff;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.75rem);color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:42em;margin:0 auto 1.4rem;font-size:.98rem}
+.cta .form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto}
+.cta input{flex:1 1 220px;padding:.75rem 1rem;border-radius:999px;border:none;font:inherit;font-size:.94rem;outline:none;color:var(--ink)}
+.cta .btn{background:#fff;color:var(--brand-deep)}
+.cta .btn:hover{background:#fff;transform:translateY(-2px)}
+
+/* 页脚 */
+footer.site{background:#221d33;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;font-size:.9rem}
+footer.site a{color:rgba(255,255,255,.8);transition:color .2s}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;margin-bottom:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{font-size:.86rem;color:rgba(255,255,255,.68);max-width:30em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:rgba(255,255,255,.58)}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;z-index:70;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(122,79,209,.35);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,box-shadow .2s;
+}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.totop:hover{box-shadow:0 14px 30px rgba(122,79,209,.5)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:rgba(34,29,51,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 移动端 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 2.4rem}
+  .hero-visual{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  nav.main-nav{margin-left:0;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem}
+  nav.main-nav a{padding:.7rem .8rem}
+  .head-inner{flex-wrap:wrap;position:relative}
+  .hero-stats{gap:1.1rem}
+  .hero-stats .stat b{font-size:1.25rem}
+  section{padding:2.6rem 0}
+  .cta{padding:2rem 1.1rem;border-radius:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .tools{gap:.6rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.85rem}
+  .card-body{padding:.85rem .85rem 1rem}
+  .card-body p{font-size:.86rem}
+  .rank{padding:.7rem .8rem;gap:.7rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.1rem}
+  .topbar .wrap{font-size:.76rem}
+  .hero h1{font-size:1.6rem}
+  .grid{grid-template-columns:1fr}
+}
+:focus-visible{outline:3px solid rgba(122,79,209,.5);outline-offset:2px;border-radius:8px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><b>51樱花动漫</b> · 每日更新新番连载与经典回看</span>
+    <span>今日推荐：冬番先行 · 剧场版专题已上线 · 2026/12/03</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="51樱花动漫 首页">
+      <span class="logo-mark">樱</span>
+      <span>51樱花动漫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#new" class="active">新番连载</a></li>
+        <li><a href="#classic">经典回看</a></li>
+        <li><a href="#calendar">追番日历</a></li>
+        <li><a href="#rank">口碑榜单</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">品牌官网 · 追番入口</span>
+        <h1 id="heroTitle">在 <em>51樱花动漫</em> 找到属于你的下一部好番</h1>
+        <p class="lead">51樱花动漫每天更新新番连载，同时保留经典作品高清回看。分类清晰、评分透明、更新节奏稳定，让每一次打开页面都能快速锁定想看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#new">进入新番连载</a>
+          <a class="btn btn-ghost" href="#rank">查看口碑榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,280+</b><span>收录作品</span></div>
+          <div class="stat"><b>每日 21:00</b><span>集中更新</span></div>
+          <div class="stat"><b>9.2 分</b><span>本期最高口碑</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span>
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70"
+             alt="51樱花动漫推荐新番展示，多名动画角色出现在樱花背景中" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- 新番连载 -->
+  <section id="new" aria-labelledby="newTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">New Season</span>
+        <h2 class="sec-title" id="newTitle">新番连载：本周活跃作品</h2>
+        <p class="sec-desc">新番连载板块覆盖当季热门与口碑黑马，支持关键词搜索与标签筛选。点击卡片下方的点赞与收藏，可以记录你的追番偏好。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only">搜索番剧</label>
+          <input id="searchInput" type="search" placeholder="搜索番剧名称、题材或标签…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip on" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="热血" aria-pressed="false">热血</button>
+          <button class="chip" data-tag="治愈" aria-pressed="false">治愈</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">共 9 部作品，点击"全部"可重置筛选。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="热血 奇幻" data-title="赤焰巡行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=640&q=70" alt="新番《赤焰巡行》热血战斗场景宣传图" loading="lazy" width="640" height="400">
+            <span class="badge new">本周新番</span>
+          </div>
+          <div class="card-body">
+            <h3>赤焰巡行</h3>
+            <div class="card-meta"><span>热血</span><span>奇幻</span><span>周六 21:00</span></div>
+            <p>少年在废墟城市点燃火种，踏上寻找失落之城的旅途。作画密度高，打斗分镜干净利落。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="326"><span aria-hidden="true">♡</span><span class="num">326</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 日常" data-title="午后樱花便当">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=640&q=70" alt="治愈系动画《午后樱花便当》的校园日常画面" loading="lazy" width="640" height="400">
+            <span class="badge">更新至 07</span>
+          </div>
+          <div class="card-body">
+            <h3>午后樱花便当</h3>
+            <div class="card-meta"><span>治愈</span><span>日常</span><span>周三 20:00</span></div>
+            <p>转学生与便当部的相遇，把普通的午后过得慢一点。适合结束一天工作后放松观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="214"><span aria-hidden="true">♡</span><span class="num">214</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 奇幻" data-title="雾港第七码头">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="悬疑动画《雾港第七码头》的港口迷雾场景" loading="lazy" width="640" height="400">
+            <span class="badge hot">口碑黑马</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港第七码头</h3>
+            <div class="card-meta"><span>悬疑</span><span>奇幻</span><span>周五 22:30</span></div>
+            <p>每逢凌晨三点，码头会多出一班无人登船的航线。推理线索藏在画面细节里，二刷收获更多。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="452"><span aria-hidden="true">♡</span><span class="num">452</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="热血" data-title="拳台之上 第二季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=640&q=70" alt="运动热血动画《拳台之上 第二季》角色特写图" loading="lazy" width="640" height="400">
+            <span class="badge new">第二季</span>
+          </div>
+          <div class="card-body">
+            <h3>拳台之上 第二季</h3>
+            <div class="card-meta"><span>热血</span><span>运动</span><span>周日 19:30</span></div>
+            <p>第二季把重心放在赛场外的训练与选择上，角色成长线更完整，节奏比第一季更紧凑。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="389"><span aria-hidden="true">♡</span><span class="num">389</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻 治愈" data-title="星屑魔法练习生">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=640&q=70" alt="奇幻动画《星屑魔法练习生》夜空与魔法光效画面" loading="lazy" width="640" height="400">
+            <span class="badge">更新至 05</span>
+          </div>
+          <div class="card-body">
+            <h3>星屑魔法练习生</h3>
+            <div class="card-meta"><span>奇幻</span><span>治愈</span><span>周一 20:30</span></div>
+            <p>不会魔法的少女，却能让掉落的星屑重新归位。温柔的分镜配上明亮的配乐，很治愈。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="178"><span aria-hidden="true">♡</span><span class="num">178</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 日常" data-title="书店里的验尸官">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="悬疑动画《书店里的验尸官》旧书店场景图" loading="lazy" width="640" height="400">
+            <span class="badge hot">评分 9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>书店里的验尸官</h3>
+            <div class="card-meta"><span>悬疑</span><span>日常</span><span>周四 21:00</span></div>
+            <p>白天整理书架，夜里协助取证。单元剧结构，每集收一桩旧案，线索回收干净利落。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="507"><span aria-hidden="true">♡</span><span class="num">507</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 治愈" data-title="海边的便利店">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=640&q=70" alt="日常治愈动画《海边的便利店》海滨小镇画面" loading="lazy" width="640" height="400">
+            <span class="badge">完结纪念</span>
+          </div>
+          <div class="card-body">
+            <h3>海边的便利店</h3>
+            <div class="card-meta"><span>日常</span><span>治愈</span><span>全 12 集</span></div>
+            <p>一家 24 小时营业的小店，收留了整条街的故事。短篇结构，任意一集都能独立观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="265"><span aria-hidden="true">♡</span><span class="num">265</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="热血 奇幻" data-title="机械纪元·黎明">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=640&q=70" alt="科幻动画《机械纪元·黎明》机甲战斗画面" loading="lazy" width="640" height="400">
+            <span class="badge new">抢先看</span>
+          </div>
+          <div class="card-body">
+            <h3>机械纪元·黎明</h3>
+            <div class="card-meta"><span>热血</span><span>奇幻</span><span>周六 23:00</span></div>
+            <p>机甲与人心的对照叙事，每集结尾都留一声重击。特效镜头数量在本季新番里排名靠前。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="341"><span aria-hidden="true">♡</span><span class="num">341</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 悬疑" data-title="邻居家的小侦探">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=640&q=70" alt="轻悬疑日常动画《邻居家的小侦探》街头场景" loading="lazy" width="640" height="400">
+            <span class="badge">更新至 09</span>
+          </div>
+          <div class="card-body">
+            <h3>邻居家的小侦探</h3>
+            <div class="card-meta"><span>日常</span><span>悬疑</span><span>周二 19:00</span></div>
+            <p>放学路上的小谜题，被拆成十几分钟一集的轻推理。轻松、不烧脑，适合配饭观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="152"><span aria-hidden="true">♡</span><span class="num">152</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经典回看 -->
+  <section id="classic" aria-labelledby="classicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow pink">Archive</span>
+        <h2 class="sec-title" id="classicTitle">经典回看：值得补完的老番片单</h2>
+        <p class="sec-desc">在 51樱花动漫 的经典回看板块，老作品按年份与题材重新整理。画幅修复、字幕校对、章节标注都做了统一处理，方便一口气补完。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=640&q=70" alt="经典动画《夏日列车》的铁道与夕阳画面" loading="lazy" width="640" height="400">
+            <span class="badge">2018</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日列车</h3>
+            <div class="card-meta"><span>青春</span><span>治愈</span><span>全 24 集</span></div>
+            <p>关于暑假末班车与告别的故事。画面色调偏暖，配乐在当年被大量讨论。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="288"><span aria-hidden="true">♡</span><span class="num">288</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511300636408-a63a89df3482?auto=format&fit=crop&w=640&q=70" alt="经典动画《雪原追迹》的雪地与远山画面" loading="lazy" width="640" height="400">
+            <span class="badge">2015</span>
+          </div>
+          <div class="card-body">
+            <h3>雪原追迹</h3>
+            <div class="card-meta"><span>冒险</span><span>悬疑</span><span>全 13 集</span></div>
+            <p>极地科考队失联后的追踪记录式叙事，节奏慢热但后劲很足，适合安静时观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="196"><span aria-hidden="true">♡</span><span class="num">196</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=640&q=70" alt="经典动画《社团招新日》的校园活动画面" loading="lazy" width="640" height="400">
+            <span class="badge">2020</span>
+          </div>
+          <div class="card-body">
+            <h3>社团招新日</h3>
+            <div class="card-meta"><span>校园</span><span>日常</span><span>全 12 集</span></div>
+            <p>群像喜剧，围绕一间将废社的美术部展开。笑点密集，角色关系推进得自然。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="231"><span aria-hidden="true">♡</span><span class="num">231</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追番日历 -->
+  <section id="calendar" aria-labelledby="calTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Schedule</span>
+        <h2 class="sec-title" id="calTitle">追番日历：一周更新节奏</h2>
+        <p class="sec-desc">把更新日固定下来，追番就不会落集。下方是本周主要作品的更新时间，时间以站内实际更新为准，通常会在标注时间前后半小时内放出。</p>
+      </div>
+      <div class="calendar">
+        <div class="day">
+          <h3>周一 <small>3 部</small></h3>
+          <ul>
+            <li>星屑魔法练习生 <span>20:30</span></li>
+            <li>雾港番外篇 <span>21:00</span></li>
+            <li>机械纪元·黎明 <span>22:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周二 <small>2 部</small></h3>
+          <ul>
+            <li>邻居家的小侦探 <span>19:00</span></li>
+            <li>午后樱花便当 <span>20:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周三 <small>3 部</small></h3>
+          <ul>
+            <li>海边的便利店 <span>19:30</span></li>
+            <li>星屑魔法练习生 <span>20:30</span></li>
+            <li>拳台之上 第二季 <span>21:30</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周四 <small>2 部</small></h3>
+          <ul>
+            <li>书店里的验尸官 <span>21:00</span></li>
+            <li>夏日列车·重制 <span>22:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周五 <small>3 部</small></h3>
+          <ul>
+            <li>雾港第七码头 <span>22:30</span></li>
+            <li>社团招新日 <span>20:00</span></li>
+            <li>赤焰巡行 <span>21:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周六 <small>3 部</small></h3>
+          <ul>
+            <li>赤焰巡行 <span>21:00</span></li>
+            <li>机械纪元·黎明 <span>23:00</span></li>
+            <li>雪原追迹·重制 <span>20:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周日 <small>2 部</small></h3>
+          <ul>
+            <li>拳台之上 第二季 <span>19:30</span></li>
+            <li>午后樱花便当 <span>20:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑榜单 -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow pink">Ranking</span>
+        <h2 class="sec-title" id="rankTitle">口碑榜单：本期综合评分 TOP 8</h2>
+        <p class="sec-desc">榜单由画面完成度、剧情节奏、角色塑造与观众反馈四项加权得出，每周更新一次。分数为本期综合值，不代表单集质量。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank"><span class="no">1</span><div class="rank-info"><b>书店里的验尸官</b><small>悬疑 · 单元剧 · 更新至 09</small></div><span class="score">9.2</span></div>
+        <div class="rank"><span class="no">2</span><div class="rank-info"><b>雾港第七码头</b><small>悬疑 · 奇幻 · 更新至 08</small></div><span class="score">9.0</span></div>
+        <div class="rank"><span class="no">3</span><div class="rank-info"><b>赤焰巡行</b><small>热血 · 奇幻 · 更新至 06</small></div><span class="score">8.8</span></div>
+        <div class="rank"><span class="no">4</span><div class="rank-info"><b>拳台之上 第二季</b><small>热血 · 运动 · 更新至 10</small></div><span class="score">8.7</span></div>
+        <div class="rank"><span class="no">5</span><div class="rank-info"><b>机械纪元·黎明</b><small>热血 · 科幻 · 更新至 04</small></div><span class="score">8.5</span></div>
+        <div class="rank"><span class="no">6</span><div class="rank-info"><b>午后樱花便当</b><small>治愈 · 日常 · 更新至 07</small></div><span class="score">8.4</span></div>
+        <div class="rank"><span class="no">7</span><div class="rank-info"><b>星屑魔法练习生</b><small>奇幻 · 治愈 · 更新至 05</small></div><span class="score">8.2</span></div>
+        <div class="rank"><span class="no">8</span><div class="rank-info"><b>海边的便利店</b><small>日常 · 治愈 · 已完结</small></div><span class="score">8.1</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动漫资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2 class="sec-title" id="newsTitle">动漫资讯：新番动态与制作解析</h2>
+        <p class="sec-desc">除了在线观看，51樱花动漫 也整理作品背后的制作信息与播出动态，帮助你判断哪一部值得先看。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季新番排期出炉，悬疑与治愈题材比重上升</h3>
+          <p>从已公布的排期看，本季悬疑类作品数量明显增加，同时治愈日常向仍保持稳定供给。多家制作公司把重点放在单集完成度上，短篇结构成为趋势。</p>
+          <div><span class="tag">排期</span><span class="tag">新番</span></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>《书店里的验尸官》第 9 集播出后评分走高</h3>
+          <p>第 9 集把前期埋下的线索集中回收，节奏明显加快。观众讨论集中在推理逻辑与画面细节的对应关系，站内评分从 8.9 升至 9.2。</p>
+          <div><span class="tag">口碑</span><span class="tag">评分</span></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>经典回看板块完成画幅修复，老番观感提升</h3>
+          <p>本轮修复覆盖 40 余部作品，重点处理了画面噪点、色偏与字幕同步问题。修复版本保留原有分镜，不做二次剪辑，观看体验更接近原始播出状态。</p>
+          <div><span class="tag">修复</span><span class="tag">经典</span></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>制作解析：《雾港第七码头》的雾气层次处理</h3>
+          <p>该作在雾气层次上采用了三层叠加方案，远景压低对比度，中景保留光源轮廓，近景强化人物剪影，最终画面在移动端也能看清关键信息。</p>
+          <div><span class="tag">解析</span><span class="tag">作画</span></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>追番习惯调研：六成观众更看重更新稳定</h3>
+          <p>在本站近期的一次读者调研中，更新时间的稳定性被排在画质与集数之前。多数人表示，只要更新时间可预期，就愿意长期跟随一部作品。</p>
+          <div><span class="tag">调研</span><span class="tag">追番</span></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-01">2026 年 11 月 1 日</time>
+          <h3>运动类动漫回暖，训练与心理描写成为新看点</h3>
+          <p>《拳台之上 第二季》播出后，运动题材重新受到关注。与以往不同的是，新一批作品把注意力放在训练方法与心理状态上，赛场只占其中一部分篇幅。</p>
+          <div><span class="tag">题材</span><span class="tag">趋势</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow pink">FAQ</span>
+        <h2 class="sec-title" id="faqTitle">常见问题</h2>
+        <p class="sec-desc">关于更新、清晰度、收藏与搜索的常见疑问，集中放在这里。点击问题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>51樱花动漫 的更新时间是固定的吗？</summary>
+          <div class="faq-a">大部分作品按追番日历标注的时间更新，集中在晚间 19:00 至 23:00 之间。遇到特殊情况会有小幅延迟，页面会在作品卡片上标注最新集数，方便确认。</div>
+        </details>
+        <details>
+          <summary>搜索不到某部作品怎么办？</summary>
+          <div class="faq-a">搜索支持番剧名称与题材标签两种匹配方式。如果名称记不清，可以输入题材词，例如"悬疑""治愈"，再从筛选结果里找。搜索框为空时默认显示全部作品。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏的区别是什么？</summary>
+          <div class="faq-a">点赞用于表达对单部作品的偏好，数字会实时变化；收藏相当于加入追番清单，按钮状态会一直保留到本次浏览结束。两者都不影响作品排序与评分。</div>
+        </details>
+        <details>
+          <summary>经典回看板块和连载板块有什么不同？</summary>
+          <div class="faq-a">经典回看收录已完结作品，按年份与题材重新归档，提供完整集数与章节标注；连载板块则以当季更新为主，按更新日排列，更强调时效性。</div>
+        </details>
+        <details>
+          <summary>榜单分数是怎么算的？</summary>
+          <div class="faq-a">评分综合画面完成度、剧情节奏、角色塑造和观众反馈四项，权重分别为百分之三十、百分之三十、百分之二十、百分之二十，每周重新计算一次。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论互动 -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Talk</span>
+        <h2 class="sec-title" id="talkTitle">追番讨论：说说你最近在看的作品</h2>
+        <p class="sec-desc">留下你的推荐或吐槽，也可以为喜欢的评论点个赞。内容会实时显示在下方列表里。</p>
+      </div>
+      <div class="comment-wrap">
+        <div class="comment-form">
+          <label class="sr-only" for="cmtName">昵称</label>
+          <input id="cmtName" type="text" placeholder="你的昵称（选填）" maxlength="20">
+          <label class="sr-only" for="cmtText">评论内容</label>
+          <textarea id="cmtText" placeholder="分享你正在追的作品、剧情感受或推荐理由…" maxlength="300"></textarea>
+          <button class="btn btn-primary" type="button" id="cmtSubmit" style="flex:0 0 auto">发布评论</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <div class="who">樱色晚风 <small>2026-12-02</small></div>
+            <p>《书店里的验尸官》真的越到后面越上头，第 9 集的线索回收太干净了，推荐给喜欢单元剧的朋友。</p>
+            <div class="comment-actions"><button class="mini" type="button" data-c="0">赞同 12</button><button class="mini" type="button">回复</button></div>
+          </div>
+          <div class="comment">
+            <div class="who">雨停之后 <small>2026-12-01</small></div>
+            <p>海边的便利店已经完结了，适合睡前一集。节奏很慢但没有废镜头，看完心情会安静下来。</p>
+            <div class="comment-actions"><button class="mini" type="button" data-c="1">赞同 8</button><button class="mini" type="button">回复</button></div>
+          </div>
+          <div class="comment">
+            <div class="who">夜班列车 <small>2026-11-30</small></div>
+            <p>希望追番日历能一直保持这个更新节奏，固定时间追番比攒着看舒服很多，不容易忘。</p>
+            <div class="comment-actions"><button class="mini" type="button" data-c="2">赞同 5</button><button class="mini" type="button">回复</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">每周一封追番简讯</h2>
+        <p>新番上线、口碑变化、补番推荐，都会整理成一封简短的邮件。填写邮箱即可订阅，随时可以退订。</p>
+        <form class="form" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">樱</span><span>51樱花动漫</span></div>
+        <p>51樱花动漫 专注动漫在线观看与追番体验，覆盖新番连载、经典回看、追番日历与口碑榜单，持续更新作品信息，帮助观众更快找到合适的下一部。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#new">新番连载</a></li>
+          <li><a href="#classic">经典回看</a></li>
+          <li><a href="#calendar">追番日历</a></li>
+          <li><a href="#rank">口碑榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资讯与交流</h4>
+        <ul>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#talk">追番讨论</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#faq">更新说明</a></li>
+          <li><a href="#rank">评分规则</a></li>
+          <li><a href="#talk">内容投稿</a></li>
+          <li><a href="#top">版权声明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51樱花动漫 版权所有 · 站内信息仅供内容展示与追番参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var tip = document.getElementById('resultTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.title + ' ' + card.dataset.tags + ' ' + card.textContent).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var tags = (card.dataset.tags || '').split(' ');
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(shown === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有找到匹配的作品，试试更换关键词或点击"全部"。';
+      grid.appendChild(div);
+    }
+    tip.textContent = '共 ' + shown + ' 部作品' + (kw ? '，关键词：' + searchInput.value.trim() : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.likes, 10);
+      var current = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? current + 1 : current - 1;
+      if(!liked && numEl.textContent !== String(base)){ numEl.textContent = base; }
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已为这部作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '✓ 已收藏' : '＋ 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      toast(faved ? '已加入追番收藏' : '已移出收藏');
+    });
+  });
+
+  /* ---------- 评论发布与赞同 ---------- */
+  var cmtSubmit = document.getElementById('cmtSubmit');
+  var cmtText = document.getElementById('cmtText');
+  var cmtName = document.getElementById('cmtName');
+  var cmtList = document.getElementById('commentList');
+
+  cmtSubmit.addEventListener('click', function(){
+    var txt = cmtText.value.trim();
+    if(txt.length < 4){
+      toast('评论至少需要 4 个字');
+      cmtText.focus();
+      return;
+    }
+    var name = cmtName.value.trim() || '匿名观众';
+    var d = new Date();
+    var dateStr = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    var node = document.createElement('div');
+    node.className = 'comment';
+    var who = document.createElement('div');
+    who.className = 'who';
+    who.textContent = name + ' ';
+    var sm = document.createElement('small');
+    sm.textContent = dateStr;
+    who.appendChild(sm);
+    var p = document.createElement('p');
+    p.textContent = txt;
+    var actions = document.createElement('div');
+    actions.className = 'comment-actions';
+    var like = document.createElement('button');
+    like.className = 'mini';
+    like.type = 'button';
+    like.textContent = '赞同 0';
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('on');
+      like.textContent = '赞同 ' + (on ? 1 : 0);
+    });
+    var reply = document.createElement('button');
+    reply.className = 'mini';
+    reply.type = 'button';
+    reply.textContent = '回复';
+    reply.addEventListener('click', function(){ toast('回复功能已记录，感谢参与讨论'); });
+    actions.appendChild(like); actions.appendChild(reply);
+    node.appendChild(who); node.appendChild(p); node.appendChild(actions);
+    cmtList.insertBefore(node, cmtList.firstChild);
+    cmtText.value = '';
+    toast('评论已发布');
+  });
+
+  document.querySelectorAll('.comment-actions .mini[data-c]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var base = parseInt(btn.textContent.replace(/\D/g,''), 10) || 0;
+      if(on){ btn.textContent = '赞同 ' + (base + 1); }
+      else { btn.textContent = '赞同 ' + base; }
+    });
+  });
+
+  /* ---------- 订阅 ---------- */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){ toast('请输入正确的邮箱地址'); return; }
+    toast('订阅成功，下一期追番简讯会发送到 ' + email);
+    subForm.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+                                                                                                       </html>
